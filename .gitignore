@@ -1,0 +1,21 @@
+# Node modules
+node_modules/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Test files
+test-music.js
+
+# Python
+__pycache__/
+*.py[cod]
+server.py
+
+# npm
+package-lock.json

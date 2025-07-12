@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <title>Pizza Belegen - Spiel für Kinder</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <h1>🍕 Pizza Belegen 🍕</h1>
+        
+        <div class="audio-controls">
+            <button id="musicToggle" class="btn btn-small">🎵 Musik An/Aus</button>
+        </div>
+        
+        <div class="main-area">
+            <div class="ingredients-panel">
+                <h2>Zutaten</h2>
+                <div class="ingredients-grid" id="ingredientsGrid">
+                    <!-- Zutaten werden hier dynamisch eingefügt -->
+                </div>
+            </div>
+            
+            <div class="pizza-area">
+                <canvas id="pizzaCanvas" width="600" height="600"></canvas>
+                <div class="controls">
+                    <button id="newPizzaBtn" class="btn btn-primary">Neue Pizza</button>
+                    <button id="saveBtn" class="btn btn-success">Pizza speichern</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <script src="audio.js"></script>
+    <script src="game.js"></script>
+</body>
+</html>
