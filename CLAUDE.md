@@ -13,21 +13,28 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 The game MUST be run through a local server to avoid CORS issues with the MP3 audio file:
 
 ```bash
-# Start local development server
-python3 server.py
+# Option 1: Python (recommended)
+python3 -m http.server 8000
 # Then open http://localhost:8000
+
+# Option 2: Node.js (requires npx)
+npx http-server -p 8000
+
+# Option 3: PHP (if available)
+php -S localhost:8000
 ```
 
 **Note**: Opening `index.html` directly with `file://` protocol will cause audio loading failures.
 
 ### Testing
 
-```bash
-# Run Playwright tests
-npx playwright test
-```
+No automated tests are currently configured. Playwright is listed as a dependency in package.json but no test files exist yet.
 
-No build step required - the game uses vanilla JavaScript.
+To set up tests in the future, create test files and update the test script in package.json.
+
+### Development
+
+No build step required - the game uses vanilla JavaScript. Simply edit the files and refresh the browser.
 
 ## Architecture
 
